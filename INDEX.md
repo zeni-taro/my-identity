@@ -7,8 +7,8 @@
 | ファイル | 内容 |
 |----------|------|
 | [profile/basic.md](profile/basic.md) | 氏名・ふりがな・ローマ字・生年月日・性別・代名詞・国籍 |
-| [profile/contact.md](profile/contact.md) | 住所・電話・メール・LinkedIn URL |
-| [profile/sizes.md](profile/sizes.md) | 服・靴のサイズ |
+| [profile/contact.md](profile/contact.md) | 住所・メール・LinkedIn URL |
+| [profile/sizes.md](profile/sizes.md) | 身長・体重・服・靴のサイズ |
 
 ## career/（職業人としての記録）
 
@@ -35,7 +35,7 @@
 |----------|------|
 | [thinking/values.md](thinking/values.md) | 価値観・判断基準・優先順位 |
 | [thinking/opinions.md](thinking/opinions.md) | 技術・業界・働き方の持論 |
-| [thinking/frameworks.md](thinking/frameworks.md) | 意思決定・資料作成の型 |
+| [thinking/frameworks.md](thinking/frameworks.md) | 資料・文章の構成／意思決定／説明・伝え方の型 |
 
 ## language/（言語学習）
 
@@ -52,4 +52,4 @@
 | [README.md](README.md) | 使い方（最短） |
 | [CLAUDE.md](CLAUDE.md) | リポジトリ方針・運用ルール |
 
-> 最終更新: 2026-11-17
+> 最終更新: 2026-12-09

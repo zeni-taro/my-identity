@@ -5,11 +5,11 @@
 
 ## 職歴 (Experience)
 
-### SAP（約4年）
+### SAP（2022/09〜）
 
 #### Technology Consultant（正社員）
 
-- 期間: 2026/04 – 現在
+- 期間: 2026/04 – 現在 ・ Tokyo, Japan ・ On-site
 - 説明（LinkedIn原文）:
   > As a Technology Consultant, I take on a technical leadership role in BTP engagements, working directly with customers to understand their requirements, provide technical guidance, and lead discussions on BTP-related topics.
   > Building on my previous hands-on experience, I focus on more advanced technical areas, including establishing best practices for BTP operations and governance, as well as designing and developing PoCs for custom AI-powered applications leveraging SAP BTP and its AI capabilities.
@@ -50,7 +50,9 @@
 #### Frontend Web Developer（アルバイト / Part-time）
 
 - 期間: 2021/04 – 2021/12 ・ 東京都
-- 説明: ビジネスパーソン向けのネットワーキング／マッチングアプリ「Yenta」のフロントエンド開発チームに所属。フロントエンド開発を担当し、モノリシックな構成を MVVM パターンへ移行（約1ヶ月で完了）。
+- 説明:
+  - ビジネスパーソン向けのネットワーキング／マッチングアプリ「Yenta」のフロントエンド開発チームに所属。
+  - フロントエンド開発を担当し、モノリシックな構成を MVVM パターンへ移行（約1ヶ月で完了）。
 - スキル: React.js, JavaScript, TypeScript, Git
 
 ## 学歴 (Education)
@@ -61,4 +63,4 @@
   - Bachelor of Engineering (BE), Computer Science（交換留学）
   - TypeScript, React.js
 
-> 最終更新: 2026-11-17
+> 最終更新: 2026-12-09
